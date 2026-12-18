@@ -1,0 +1,20 @@
+{
+  "name": "@voxa/avatar-plugin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Portable, self-contained 3D avatar renderer and lip-sync physics plugin.",
+  "exports": {
+    ".": "./index.ts",
+    "./contracts": "./contracts/index.ts",
+    "./contracts/pose": "./contracts/pose.ts",
+    "./contracts/physics": "./contracts/physics.ts",
+    "./contracts/appearance": "./contracts/appearance.ts",
+    "./contracts/plugin": "./contracts/plugin.ts",
+    "./lipsync": "./lipsync/index.ts",
+    "./renderer": "./renderer/index.ts"
+  },
+  "scripts": {
+    "test": "tsx tests/contract.test.ts"
+  }
+}
